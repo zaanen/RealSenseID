@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Secrets / lokaal
+.env
+
+# Gegenereerde rapporten
+*.md
+!README.md

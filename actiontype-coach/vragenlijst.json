@@ -1,0 +1,80 @@
+{
+  "titel": "ActionType Coach - vragenlijst",
+  "schaal_min": 1,
+  "schaal_max": 5,
+  "schaal_labels": {
+    "1": "helemaal oneens",
+    "2": "oneens",
+    "3": "neutraal",
+    "4": "eens",
+    "5": "helemaal eens"
+  },
+  "dimensies": {
+    "E_I": {
+      "naam": "Energierichting",
+      "pool_a": "Introvert",
+      "pool_b": "Extravert",
+      "uitleg": "Waar haal je energie vandaan: uit jezelf/rust (introvert) of uit contact/actie (extravert)."
+    },
+    "S_N": {
+      "naam": "Informatieverwerking",
+      "pool_a": "Concreet",
+      "pool_b": "Conceptueel",
+      "uitleg": "Richt je je op feiten en het hier-en-nu (concreet) of op patronen en mogelijkheden (conceptueel)."
+    },
+    "T_F": {
+      "naam": "Beslissen",
+      "pool_a": "Logica",
+      "pool_b": "Gevoel",
+      "uitleg": "Beslis je vooral op basis van logica/analyse of op basis van gevoel/harmonie."
+    },
+    "J_P": {
+      "naam": "Structuur",
+      "pool_a": "Plannend",
+      "pool_b": "Flexibel",
+      "uitleg": "Werk je graag gestructureerd en gepland of juist open en flexibel."
+    },
+    "BUIG_STREK": {
+      "naam": "Bewegingsvoorkeur",
+      "pool_a": "Buigvoorkeur",
+      "pool_b": "Strekvoorkeur",
+      "uitleg": "Voel je je sterker in samentrekkende, gecontroleerde houdingen (buigen) of in open, krachtige strekbewegingen (strekken)."
+    },
+    "FOCUS": {
+      "naam": "Aandachtsfocus",
+      "pool_a": "Interne focus",
+      "pool_b": "Externe focus",
+      "uitleg": "Let je bij het bewegen vooral op je eigen lichaam/techniek (intern) of op het doel/de omgeving (extern)."
+    }
+  },
+  "vragen": [
+    {"id": "EI1", "dimensie": "E_I", "naar_pool": "b", "tekst": "Ik krijg energie van het samenzijn en samenwerken met veel mensen."},
+    {"id": "EI2", "dimensie": "E_I", "naar_pool": "a", "tekst": "Na een drukke dag heb ik tijd alleen nodig om op te laden."},
+    {"id": "EI3", "dimensie": "E_I", "naar_pool": "b", "tekst": "Ik denk het liefst hardop en in gesprek met anderen."},
+
+    {"id": "SN1", "dimensie": "S_N", "naar_pool": "a", "tekst": "Ik werk het liefst met concrete feiten, details en praktische stappen."},
+    {"id": "SN2", "dimensie": "S_N", "naar_pool": "b", "tekst": "Ik zie snel grote lijnen, patronen en toekomstige mogelijkheden."},
+    {"id": "SN3", "dimensie": "S_N", "naar_pool": "a", "tekst": "Ik vertrouw vooral op wat ik direct kan waarnemen en ervaren."},
+
+    {"id": "TF1", "dimensie": "T_F", "naar_pool": "a", "tekst": "Bij beslissingen weeg ik vooral de logica en de feiten af."},
+    {"id": "TF2", "dimensie": "T_F", "naar_pool": "b", "tekst": "Ik houd bij beslissingen sterk rekening met gevoelens en de sfeer in de groep."},
+    {"id": "TF3", "dimensie": "T_F", "naar_pool": "a", "tekst": "Eerlijke, directe feedback vind ik belangrijker dan dat het aardig klinkt."},
+
+    {"id": "JP1", "dimensie": "J_P", "naar_pool": "a", "tekst": "Ik werk graag met een duidelijk plan en afgeronde taken."},
+    {"id": "JP2", "dimensie": "J_P", "naar_pool": "b", "tekst": "Ik houd mijn opties graag open en pas me aan als de situatie verandert."},
+    {"id": "JP3", "dimensie": "J_P", "naar_pool": "a", "tekst": "Deadlines en structuur geven mij rust en overzicht."},
+
+    {"id": "BS1", "dimensie": "BUIG_STREK", "naar_pool": "a", "tekst": "Ik voel me sterk in gecontroleerde, samentrekkende houdingen (denk aan licht voorover, in balans, klaar om te reageren)."},
+    {"id": "BS2", "dimensie": "BUIG_STREK", "naar_pool": "b", "tekst": "Ik kom het best tot mijn recht in open, krachtige strekbewegingen (denk aan uitreiken, springen, naar buiten bewegen)."},
+    {"id": "BS3", "dimensie": "BUIG_STREK", "naar_pool": "a", "tekst": "Bij spanning trek ik mezelf eerder samen en zoek ik controle dan dat ik me groot maak."},
+
+    {"id": "FO1", "dimensie": "FOCUS", "naar_pool": "a", "tekst": "Tijdens het bewegen let ik vooral op mijn eigen techniek en lichaamsgevoel."},
+    {"id": "FO2", "dimensie": "FOCUS", "naar_pool": "b", "tekst": "Tijdens het bewegen richt ik me vooral op het doel of de omgeving (de bal, de tegenstander, het eindpunt)."},
+    {"id": "FO3", "dimensie": "FOCUS", "naar_pool": "a", "tekst": "Aanwijzingen over hoe ik een beweging precies uitvoer helpen mij meer dan aanwijzingen over het resultaat."}
+  ],
+  "open_vragen": [
+    {"id": "OPEN1", "tekst": "Waar word je echt enthousiast van of waar gaat het je makkelijk af?"},
+    {"id": "OPEN2", "tekst": "In welke situaties raak je gespannen, gefrustreerd of geblokkeerd?"},
+    {"id": "OPEN3", "tekst": "Wat wil je bereiken en waarbij zou je graag gecoacht worden?"}
+  ]
+}
